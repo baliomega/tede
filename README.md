@@ -54,3 +54,7 @@ Everything is saved automatically to `~/Library/Application Support/Tede/` (`tas
 - `Sources/NotesView.swift` — meeting list, calendar and editor
 - `Sources/NotesTextView.swift` — the notes text area (links, bullets, highlight)
 - `Sources/ArchiveView.swift`, `Sources/TipsView.swift`, `Sources/TedeApp.swift` — archive, tips, menus
+
+## Licence
+
+[MIT](LICENSE) © 2026 baliomega
